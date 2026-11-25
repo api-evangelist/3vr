@@ -82,7 +82,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [3Vr Domain Security](https://apis.io/security/3vr/3vr-domain-security/)
+- [3VR Domain Security](https://apis.io/security/3vr/3vr-domain-security/)
 
 ## Where to find this API
 
